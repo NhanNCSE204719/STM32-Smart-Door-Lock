@@ -59,25 +59,16 @@ This project demonstrates practical applications of embedded C programming, micr
 
 ## 5. System Architecture
 
-The system consists of three main functional stages:
+```mermaid
+flowchart LR
+    A["4x4 Matrix Keypad"] -->|GPIO| B["STM32F411RE"]
+    B -->|I2C1| C["LCD 1602 + PCF8574"]
+    B -->|TIM2 CH3 - PWM| D["SG90 Servo Motor"]
+    B -->|GPIO| E["S8050 Transistor"]
+    E --> F["Buzzer"]
+    B <-->|USART2| G["PC / Serial Monitor"]
+```
 
-**Input Layer**
-
-- 4x4 matrix keypad.
-- User password input.
-
-**Processing Layer**
-
-- STM32F411RE microcontroller.
-- Password verification.
-- Incorrect attempt counting.
-- Lockout timing and control logic.
-
-**Output Layer**
-
-- LCD display for visual feedback.
-- Servo motor for door control.
-- Buzzer for security alerts.
 
 ## 6. Pin Configuration
 
