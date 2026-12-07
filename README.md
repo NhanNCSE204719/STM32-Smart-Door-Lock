@@ -249,3 +249,9 @@ This project was developed for educational purposes and demonstrates the fundame
 Engineering Student | Embedded Systems | Digital IC Design
 
 GitHub: [NhanNCSE204719](https://github.com/NhanNCSE204719)
+## Project Demonstration
+
+The following video demonstrates the practical
+operation of the STM32 Smart Door Lock System.
+
+[Watch Project Demo](C:\Users\HP\Documents\STM32-Smart-Door-Lock\STM32-Smart-Door-Lock\Demo)
