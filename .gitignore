@@ -1,0 +1,28 @@
+# STM32CubeIDE build directories
+Debug/
+Release/
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+
+# Eclipse workspace metadata
+.metadata/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
